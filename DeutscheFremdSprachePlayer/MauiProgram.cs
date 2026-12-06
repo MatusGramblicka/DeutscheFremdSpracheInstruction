@@ -15,6 +15,7 @@ namespace DeutscheFremdSprachePlayer
                 });
 
             builder.Services.AddMauiBlazorWebView();
+            builder.Services.AddSingleton<Services.IAudioPlayer, AndroidAudioPlayer>();
 
 #if DEBUG
     		builder.Services.AddBlazorWebViewDeveloperTools();
